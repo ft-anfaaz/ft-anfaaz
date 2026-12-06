@@ -42,7 +42,7 @@
 - I work as a **Software Engineer**, specialising in **AI & Data**, based in Cork, Ireland (open to relocate).
 - I hold an **MSc in Artificial Intelligence** from Munster Technological University, where my thesis focused on **multimodal transformer systems for mental-health signal detection** and **explainable AI (XAI)**.
 - I bring a **production engineering background** (XQuery, Java, SQL, enterprise insurance systems) together with hands-on ML expertise in **PyTorch, Hugging Face Transformers, deep learning, and transformer-based NLP**.
-- I'm expanding into **big data processing with PySpark** and **metaheuristic optimisation & decision analytics**.
+- I'm **AWS Certified AI Practitioner**-certified, with hands-on knowledge of **Amazon Bedrock** and **SageMaker**, and I'm expanding into **generative AI, RAG, and prompt engineering**.
 - Ask me about **document-generation systems & production insurance platforms**, **transformer models, NLP, and multimodal AI**, **explainable AI (Integrated Gradients, Captum)**, or **query optimisation (XQuery / SQL) at enterprise scale**.
 - Fun fact: I'm also currently working part-time at a pizza restaurant 🍕 — turns out time-management under pressure translates well to shipping code.
 
@@ -104,6 +104,33 @@
 <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apache-netbeanside&logoColor=white"/>
 </p>
 
+**AWS Services**
+
+<p>
+<img src="https://img.shields.io/badge/Amazon%20Bedrock-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20SageMaker-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20Q-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20Rekognition-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20Comprehend-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20Textract-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20Transcribe-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20IAM-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20S3-FF9900?style=flat-square&logo=amazons3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
+</p>
+
+**AI & ML Concepts**
+
+<p>
+<img src="https://img.shields.io/badge/Generative%20AI-6A5ACD?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG-6A5ACD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-6A5ACD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Foundation%20Models-6A5ACD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Fine--Tuning-6A5ACD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Responsible%20AI-6A5ACD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Model%20Evaluation-6A5ACD?style=flat-square"/>
+</p>
+
 **Libraries**
 
 <p>
@@ -114,6 +141,20 @@
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Captum-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenAI%20Whisper-412991?style=flat-square&logo=openai&logoColor=white"/>
+</p>
+
+<br/>
+
+<!-- ================= CERTIFICATIONS ================= -->
+
+## 📜 Certifications
+
+<p>
+<img src="https://img.shields.io/badge/AWS%20Certified%20AI%20Practitioner%20(AIF--C01)-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<br/>
+<img src="https://img.shields.io/badge/Infosys%20Certified%20Database%20%26%20SQL%20Professional-007CC3?style=flat-square"/>
+<img src="https://img.shields.io/badge/Infosys%20Certified%20Python%20Associate-007CC3?style=flat-square"/>
+<img src="https://img.shields.io/badge/Infosys%20Certified%20Agile%20Developer-007CC3?style=flat-square"/>
 </p>
 
 <br/>
@@ -158,9 +199,9 @@ records, bookings, payments, authentication, and reporting.
 <td width="50%" valign="top">
 
 ### 🏢 Insurance Document-Generation Platform (Infosys)
-`XQuery` `Java` `SQL` `XML`
+`XQuery` `Java` `SQL` `RESTful API`
 
-30+ production document templates and XML transformations on Majesco Cloud
+30+ production document templates and transformation logic on Majesco Cloud
 Insurer for the Aetna platform, supporting monthly production releases.
 
 </td>
@@ -169,7 +210,14 @@ Insurer for the Aetna platform, supporting monthly production releases.
 
 <br/>
 
+<!-- ================= GITHUB ANALYTICS ================= -->
 
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats-theta-bay-11.vercel.app/api?username=ft-anfaaz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats-theta-bay-11.vercel.app/api/top-langs/?username=ft-anfaaz&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
